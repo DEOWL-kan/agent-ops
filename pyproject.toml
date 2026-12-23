@@ -1,0 +1,13 @@
+[project]
+name = "agent-ops"
+version = "0.1.0"
+description = "Zero-dependency control plane for multi-agent engineering: Orca seat automation, resource leases, heterogeneous review gates, PR watcher, and safe disk/worktree hygiene."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

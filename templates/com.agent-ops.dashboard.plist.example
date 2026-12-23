@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.agent-ops.dashboard</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/bin/env</string>
+    <string>python3</string>
+    <string>/ABS/PATH/TO/agent-ops/serve.py</string>
+    <string>--port</string>
+    <string>18900</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>AGENT_OPS_ROOT</key>
+    <string>/ABS/PATH/TO/agent-ops</string>
+    <key>AGENT_OPS_STATE_DIR</key>
+    <string>/ABS/PATH/TO/HOME/.local/state/agent-ops</string>
+  </dict>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <key>StandardOutPath</key>
+  <string>/tmp/agent-ops-serve.log</string>
+  <key>StandardErrorPath</key>
+  <string>/tmp/agent-ops-serve.err.log</string>
+</dict>
+</plist>

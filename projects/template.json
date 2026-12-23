@@ -1,0 +1,37 @@
+{
+  "id": "my-project",
+  "name": "My Project",
+  "root": "/abs/path/to/my-workspace",
+  "adapter": "generic",
+  "sot_dir": "/abs/path/to/my-workspace/tasks",
+  "rules_file": "AGENTS.md",
+  "handoff_file": "CONTROLLER_HANDOFF.md",
+  "backlog_ledger_file": "BACKLOG_LEDGER.md",
+  "repos": [
+    {
+      "id": "main-repo",
+      "path": "/abs/path/to/my-workspace/main-repo",
+      "github": "your-org/your-repo",
+      "base_branch": "main",
+      "stack": "generic"
+    }
+  ],
+  "leases": {
+    "cpu_heavy": {
+      "capacity": 2,
+      "ttl_sec": 1800,
+      "description": "Heavy test/build concurrency limit"
+    }
+  },
+  "review": {
+    "provider": "codex",
+    "model": "gpt-6.3-astra",
+    "default_effort": "high",
+    "complex_effort": "xhigh",
+    "agy_pre_review_models": [
+      "gemini-4-carbon-high",
+      "gemini-4-neon-xhigh"
+    ]
+  },
+  "governance_checks": []
+}
